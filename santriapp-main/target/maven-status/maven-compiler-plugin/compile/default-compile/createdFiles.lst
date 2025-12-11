@@ -1,0 +1,4 @@
+com\zamy\santriapp\entity\Santri.class
+com\zamy\santriapp\controller\SantriController.class
+com\zamy\santriapp\repository\SantriRepository.class
+com\zamy\santriapp\SantriappApplication.class
